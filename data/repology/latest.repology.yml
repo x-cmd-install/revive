@@ -1,10 +1,14 @@
-- repo: homebrew
+- repo: nix_stable_25_11
   srcname: revive
   visiblename: revive
-  version: HEAD
+  version: 1.11.0
   origversion: null
-  status: rolling
+  status: outdated
   summary: Fast, configurable, extensible, flexible, and beautiful linter for Go
+  maintainers:
+    - maaslalani0@gmail.com
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: revive
@@ -62,6 +66,13 @@
   version: 1.17.1
   origversion: null
   status: newest
+  summary: Fast, configurable, extensible, flexible, and beautiful linter for Go
+- repo: homebrew
+  srcname: revive
+  visiblename: revive
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Fast, configurable, extensible, flexible, and beautiful linter for Go
 - repo: macports
   srcname: devel/revive
@@ -143,17 +154,6 @@
     - maaslalani0@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: revive
-  visiblename: revive
-  version: 1.11.0
-  origversion: null
-  status: outdated
-  summary: Fast, configurable, extensible, flexible, and beautiful linter for Go
-  maintainers:
-    - maaslalani0@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: revive
   visiblename: revive
@@ -174,17 +174,6 @@
   summary: Fast, configurable, extensible, flexible, and beautiful linter for Go
   maintainers:
     - andrew_field@hotmail.co.uk
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: revive
-  binname: revive
-  visiblename: revive
-  version: 1.17.0
-  origversion: 1.17.0-1
-  status: outdated
-  summary: faster, stricter, configurable, extensible, and beautiful drop-in replacement for golint
   licenses:
     - MIT
 - repo: slackbuilds
