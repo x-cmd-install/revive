@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.1` (2026-10-07)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 5,574 · **Forks**: 335 · **Open issues**: 546 · **Contributors**: 148
+- **Stars**: 5,575 · **Forks**: 337 · **Open issues**: 546 · **Contributors**: 148
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 1199 · **Open PRs**: 21 · **Closed issues**: 496 · **Open issues**: 50 · **Commits**: 1500
+- **Releases**: 47 · **Merged PRs**: 1200 · **Open PRs**: 21 · **Closed issues**: 496 · **Open issues**: 50 · **Commits**: 1501
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 14 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -79,6 +79,17 @@ Lowest-scoring checks:
 | [revive_windows_amd64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_windows_amd64.tar.gz) | 4.5 MiB | `native/win/x64` |
 | [revive_windows_arm64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_windows_arm64.tar.gz) | 4.0 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **20** distros on [repology.org](https://repology.org/project/revive). **5** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.17.0` | ⚠️ outdated |
+| Homebrew | `1.17.1` | ✅ latest |
+| Nix unstable | `1.17.1` | ✅ latest |
+| Void | `1.13.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for revive lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `revive` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +99,4 @@ Install metadata for revive lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:28:11Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:40:15Z._
