@@ -1,14 +1,3 @@
-- repo: nix_stable_25_11
-  srcname: revive
-  visiblename: revive
-  version: 1.11.0
-  origversion: null
-  status: outdated
-  summary: Fast, configurable, extensible, flexible, and beautiful linter for Go
-  maintainers:
-    - maaslalani0@gmail.com
-  licenses:
-    - MIT
 - repo: arch
   subrepo: extra
   srcname: revive
@@ -154,6 +143,17 @@
     - maaslalani0@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: revive
+  visiblename: revive
+  version: 1.11.0
+  origversion: null
+  status: outdated
+  summary: Fast, configurable, extensible, flexible, and beautiful linter for Go
+  maintainers:
+    - maaslalani0@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: revive
   visiblename: revive
@@ -163,6 +163,17 @@
   summary: Fast, configurable, extensible, flexible, and beautiful linter for Go
   maintainers:
     - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: revive
+  visiblename: revive
+  version: 1.17.1
+  origversion: null
+  status: newest
+  summary: Fast, configurable, extensible, flexible, and beautiful linter for Go
+  maintainers:
+    - andrew_field@hotmail.co.uk
   licenses:
     - MIT
 - repo: nix_unstable
