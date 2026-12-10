@@ -48,22 +48,22 @@ x install revive
 
 ## 流行度
 
-- **Star**: 5,577 · **Fork**: 336 · **开放 issue**: 546 · **贡献者**: 148
+- **Star**: 5,579 · **Fork**: 336 · **开放 issue**: 547 · **贡献者**: 148
 
 ## 累计统计
 
-- **发布数**: 47 · **已合并 PR**: 1200 · **开放 PR**: 21 · **已关闭 issue**: 496 · **开放 issue**: 50 · **提交数**: 1501
+- **发布数**: 47 · **已合并 PR**: 1200 · **开放 PR**: 22 · **已关闭 issue**: 496 · **开放 issue**: 51 · **提交数**: 1501
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-19 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-20 | 14 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -79,6 +79,17 @@ x install revive
 | [revive_windows_amd64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_windows_amd64.tar.gz) | 4.5 MiB | `native/win/x64` |
 | [revive_windows_arm64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_windows_arm64.tar.gz) | 4.0 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/revive) 上共有 **20** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.17.0` | ⚠️ outdated |
+| Homebrew | `1.17.1` | ✅ latest |
+| Nix unstable | `1.17.1` | ✅ latest |
+| Void | `1.13.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 revive 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `revive` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +99,4 @@ revive 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:46:36Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T15:43:04Z._
