@@ -34,11 +34,11 @@
   binname: revive
   visiblename: devel/revive
   version: 1.12.0
-  origversion: 1.12.0_14
+  origversion: 1.12.0_15
   status: outdated
   summary: Extensible static code analysis framework for Go
   maintainers:
-    - lcook@freebsd.org
+    - ports@freebsd.org
   categories:
     - devel
 - repo: gnuguix
