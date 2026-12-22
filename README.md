@@ -14,13 +14,13 @@ x install revive
 
 ## Code insight
 
-Total: **45,133** lines of code across **733** files in the top 5 languages.
+Total: **47,893** lines of code across **746** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 34,818 | 2,574 | 6,290 | 685 |
+| Go | 37,577 | 2,773 | 6,788 | 698 |
 | Json | 9,826 | 0 | 0 | 6 |
-| Toml | 418 | 26 | 42 | 40 |
+| Toml | 419 | 26 | 42 | 40 |
 | Makefile | 37 | 0 | 12 | 1 |
 | Sh | 17 | 2 | 3 | 1 |
 
@@ -42,42 +42,54 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.17.1` (2026-10-07)
-- **Last commit**: 2026-12-15
-- **Assets in release**: 9
+- **Latest**: `v1.18.0` (2026-12-22)
+- **Last commit**: 2026-12-22
+- **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 5,585 · **Forks**: 338 · **Open issues**: 553 · **Contributors**: 155
+- **Stars**: 5,585 · **Forks**: 337 · **Open issues**: 553 · **Contributors**: 156
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 1217 · **Open PRs**: 5 · **Closed issues**: 504 · **Open issues**: 49 · **Commits**: 1518
+- **Releases**: 48 · **Merged PRs**: 1221 · **Open PRs**: 1 · **Closed issues**: 506 · **Open issues**: 47 · **Commits**: 1522
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 15 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/mgechev/revive/releases/download/v1.17.1/checksums.txt) | 740 B | `other` |
-| [revive_darwin_amd64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_darwin_amd64.tar.gz) | 4.4 MiB | `native/darwin/x64` |
-| [revive_darwin_arm64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_darwin_arm64.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
-| [revive_linux_386.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_linux_386.tar.gz) | 4.2 MiB | `native/unknown` |
-| [revive_linux_amd64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_linux_amd64.tar.gz) | 4.3 MiB | `native/linux/x64` |
-| [revive_linux_arm64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_linux_arm64.tar.gz) | 3.9 MiB | `native/linux/arm64` |
-| [revive_windows_386.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_windows_386.tar.gz) | 4.4 MiB | `native/win/x64` |
-| [revive_windows_amd64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_windows_amd64.tar.gz) | 4.5 MiB | `native/win/x64` |
-| [revive_windows_arm64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.17.1/revive_windows_arm64.tar.gz) | 4.0 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/mgechev/revive/releases/download/v1.18.0/checksums.txt) | 740 B | `other` |
+| [revive.intoto.jsonl](https://github.com/mgechev/revive/releases/download/v1.18.0/revive.intoto.jsonl) | 11.7 KiB | `other` |
+| [revive_darwin_amd64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.18.0/revive_darwin_amd64.tar.gz) | 3.8 MiB | `native/darwin/x64` |
+| [revive_darwin_arm64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.18.0/revive_darwin_arm64.tar.gz) | 3.5 MiB | `native/darwin/arm64` |
+| [revive_linux_386.tar.gz](https://github.com/mgechev/revive/releases/download/v1.18.0/revive_linux_386.tar.gz) | 3.5 MiB | `native/unknown` |
+| [revive_linux_amd64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.18.0/revive_linux_amd64.tar.gz) | 3.7 MiB | `native/linux/x64` |
+| [revive_linux_arm64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.18.0/revive_linux_arm64.tar.gz) | 3.4 MiB | `native/linux/arm64` |
+| [revive_windows_386.tar.gz](https://github.com/mgechev/revive/releases/download/v1.18.0/revive_windows_386.tar.gz) | 3.7 MiB | `native/win/x64` |
+| [revive_windows_amd64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.18.0/revive_windows_amd64.tar.gz) | 3.9 MiB | `native/win/x64` |
+| [revive_windows_arm64.tar.gz](https://github.com/mgechev/revive/releases/download/v1.18.0/revive_windows_arm64.tar.gz) | 3.5 MiB | `native/win/arm64` |
+
+## Distribution status
+
+Reported by **20** distros on [repology.org](https://repology.org/project/revive). **5** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.17.0` | ⚠️ outdated |
+| Homebrew | `1.17.1` | ✅ latest |
+| Nix unstable | `1.17.1` | ✅ latest |
+| Void | `1.13.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -88,4 +100,4 @@ Install metadata for revive lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:17:46Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:04:32Z._
