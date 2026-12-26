@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 12015,
       "digest": "sha256:528c6bd9817adcbf254d04cd52dd320acb38cabfdf81b8c4a611dc3bf6c0c99e",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-22T04:37:01Z",
       "updated_at": "2026-12-22T04:37:01Z",
       "browser_download_url": "https://github.com/revive-lint/revive/releases/download/v1.18.0/revive.intoto.jsonl"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3642746,
       "digest": "sha256:25af5a085ab9bf23ff4cbe25975ab5a260bd9b53e10d10c697e34f1152d9c14e",
-      "download_count": 235,
+      "download_count": 277,
       "created_at": "2026-12-22T04:36:53Z",
       "updated_at": "2026-12-22T04:36:54Z",
       "browser_download_url": "https://github.com/revive-lint/revive/releases/download/v1.18.0/revive_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3661082,
       "digest": "sha256:f430ee59e002e3a2ec2a6b09377ced0fe0b5086e70ba843dfb05dec103bce5d7",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-22T04:36:55Z",
       "updated_at": "2026-12-22T04:36:55Z",
       "browser_download_url": "https://github.com/revive-lint/revive/releases/download/v1.18.0/revive_linux_386.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3926452,
       "digest": "sha256:95596002e204ca84aa1934c8c6d7279f83b0869fc4201e8f72b8b96978c1d167",
-      "download_count": 177,
+      "download_count": 243,
       "created_at": "2026-12-22T04:36:55Z",
       "updated_at": "2026-12-22T04:36:56Z",
       "browser_download_url": "https://github.com/revive-lint/revive/releases/download/v1.18.0/revive_linux_amd64.tar.gz"
