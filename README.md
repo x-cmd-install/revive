@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,584 · **Forks**: 337 · **Open issues**: 552 · **Contributors**: 155
+- **Stars**: 5,586 · **Forks**: 336 · **Open issues**: 552 · **Contributors**: 155
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 1217 · **Open PRs**: 5 · **Closed issues**: 503 · **Open issues**: 49 · **Commits**: 1522
+- **Releases**: 48 · **Merged PRs**: 1217 · **Open PRs**: 6 · **Closed issues**: 503 · **Open issues**: 49 · **Commits**: 1522
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-01 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-06 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-28 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-02 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-07 | 15 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for revive lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:32:20Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:21:34Z._
